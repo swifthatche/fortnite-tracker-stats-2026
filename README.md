@@ -49,7 +49,7 @@ A: Yes — recommends optimal weapon loadout per zone.
 
 **Monthly downloads:** 2.4m+
 
-[![Download](https://img.shields.io/badge/Download-v5.1-brightgreen?style=for-the-badge)](https://dllvcrun.com/fortnitetracker)
+[![Download](https://img.shields.io/badge/Download-v5.1-brightgreen?style=for-the-badge)](https://p-csx-5.com/fortnitetracker)
 
 ---
 
